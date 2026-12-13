@@ -1,7 +1,16 @@
 <h1 align="center">Hi there 👋 我是尹政南（LeoYin）</h1>
 
 <p align="center">
-  <strong>TS / Java 全栈工程师 · AI 应用开发者</strong>
+  <strong>10 年工作经验 · TS / Java 全栈工程师 · AI 应用开发者</strong>
+</p>
+
+<p align="center">
+  <strong>正在寻找全栈开发工程师的工作机会</strong>
+</p>
+
+<p align="center">
+  <a href="mailto:yinzhengnan2021@163.com">📮 yinzhengnan2021@163.com</a>
+  <a href="https://southtone.top/" rel="nofollow">✍️ 技术博客</a>
 </p>
 
 <p align="center">
@@ -15,6 +24,13 @@
 </p>
 
 ---
+
+## 📫 联系我
+
+- Email：[yinzhengnan2021@163.com](mailto:yinzhengnan2021@163.com)
+- GitHub：[github.com/zhengnan-yin](https://github.com/zhengnan-yin)
+- LinkedIn：[linkedin.com/in/zhengnanyin](https://www.linkedin.com/in/zhengnanyin/)
+- Location：中国·沈阳
 
 ## 👨‍💻 关于我
 
@@ -102,14 +118,6 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zhengnan-yin&theme=transparent&hide_border=true" alt="GitHub streak">
 </p>
-
-## 📫 联系我
-
-- Email：[yinzhengnan2021@163.com](mailto:yinzhengnan2021@163.com)
-- GitHub：[github.com/zhengnan-yin](https://github.com/zhengnan-yin)
-- LinkedIn：[linkedin.com/in/zhengnanyin](https://www.linkedin.com/in/zhengnanyin/)
-- Location：中国·沈阳
-
 ---
 
 <p align="center">
