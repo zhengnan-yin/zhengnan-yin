@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="mailto:yinzhengnan2021@163.com">📮 yinzhengnan2021@163.com</a>
-  <a href="https://southtone.top/" rel="nofollow">✍️ 技术博客</a>
+  <a href="https://blog.southtone.top/posts/" rel="nofollow">✍️ 技术博客</a>
 </p>
 
 <p align="center">
