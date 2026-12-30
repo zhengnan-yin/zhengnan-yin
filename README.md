@@ -11,6 +11,7 @@
 <p align="center">
   <a href="mailto:yinzhengnan2021@163.com">📮 yinzhengnan2021@163.com</a>
   <a href="https://blog.southtone.top/posts/" rel="nofollow">✍️ 技术博客</a>
+  <a href="https://southtone.top" rel="nofollow">💻 个人开发英语学习网站</a>
 </p>
 
 <p align="center">
@@ -39,7 +40,7 @@
 ## 🛠️ 技术栈
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,nodejs,nestjs,java,spring,postgres,redis,docker,nginx,git,figma&perline=8" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,nodejs,nestjs,java,spring,postgres,redis,docker,nginx,git,figma,golang&perline=8" alt="Tech stack">
 </p>
 
 ### 前端与工程化
@@ -48,7 +49,7 @@
 
 ### 后端与数据
 
-`Java` `Spring Boot` `Spring Cloud` `Node.js` `NestJS` `Hono` `PostgreSQL` `MySQL` `Prisma` `Drizzle` `Redis` `RabbitMQ`
+`Java` `Spring Boot` `Spring Cloud` `Node.js` `NestJS` `Hono` `Go` `Gin` `PostgreSQL` `MySQL` `Prisma` `Drizzle` `Redis` `RabbitMQ`
 
 ### AI 与基础设施
 
